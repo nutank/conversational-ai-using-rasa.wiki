@@ -1,7 +1,7 @@
 # 1. Install Python 3.6 
 ## Windows 
 
-Download and install the executable for version 3.6.5 from official website https://www.python.org/downloads/ . 
+Download and install the executable for **version 3.6.5** from official website https://www.python.org/downloads/ . 
 Please make sure tick the checkbox to “Add Python 3.6 to PATH” at the time of installing
 Verify if python 3.6 got installed by going to command prompt and type
 
@@ -9,10 +9,17 @@ Verify if python 3.6 got installed by going to command prompt and type
 `> python --version `
 
 Make sure this shows version 3.6.5
-In case there was already a previous version of python on the system, the above would return a different version. To get python 3.6 working,
-Make sure that the newly installed python 3.6 was added in the PATH variable as follows. To check Hit Start, type “Advanced system settings,” and then select the “View advanced system settings” option. In the “System Properties” window that opens, on the “Advanced” tab, click the “Environment Variables” button. Check if the newly installed path is present in the PATH variable. 
-To start using the the new version of python, fire up File Manager and head to the folder where you installed Python 3 (C:\Users\[username]\AppData\Local\Programs\Python\Python36 by default). Make a copy of the “python.exe” file, and rename that copy (not the original) to “python3.exe”. 
-Open a new command prompt (the environmental variables refresh with each new command prompt you open), and type 
+
+In case there was already a previous version of python on the system, the above would return a different version. 
+
+To get python 3.6 working,
+* Make sure that the newly installed python 3.6 was added in the PATH variable as follows. To check Hit Start, type “Advanced system settings,” and then select the “View advanced system settings” option. 
+* In the “System Properties” window that opens, on the “Advanced” tab, click the “Environment Variables” button. * * Check if the newly installed path is present in the PATH variable. 
+
+To start using the the new version of python, 
+* fire up File Manager and head to the folder where you installed Python 3 (C:\Users\[username]\AppData\Local\Programs\Python\Python36 by default). 
+* Make a copy of the “python.exe” file, and rename that copy (not the original) to “python3.exe”. 
+* Open a new command prompt (the environmental variables refresh with each new command prompt you open), and type 
 
 
 `> python3 --version`
@@ -169,7 +176,10 @@ This will install RASA nlu, RASA core and some other python dependencies.
 `> python -m spacy download en`
 
 ### Please note: _You may face issues installing RASA core or RASA NLU if you don’t have C++ compiler installed. _
-_In case of **Windows**, this can be installed by installing C++ compiler tools and Windows SDK via Visual Studio. Simplest way to do so will be to:_
+
+_In case of **Windows**, this can be installed by installing C++ compiler tools and Windows SDK via Visual Studio. 
+
+Simplest way to do so will be to:_
 _Open Visual Studio._
 _Choose File | New | Project | C++ and you will be prompted to install the necessary components._
 
