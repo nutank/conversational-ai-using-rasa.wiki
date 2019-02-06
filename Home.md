@@ -6,6 +6,6 @@
 
 
 ### Feedback Form
-[https://goo.gl/forms/YZFC1SABfXlpY8bV2](https://goo.gl/forms/Sb5pFZbzrjDbZQKY2)
+[https://goo.gl/forms/YZFC1SABfXlpY8bV2](https://goo.gl/forms/YZFC1SABfXlpY8bV2)
 
 
