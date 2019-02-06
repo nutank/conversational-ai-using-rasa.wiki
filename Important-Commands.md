@@ -23,7 +23,7 @@
 ## 8. Tain RASA core
 ` python -m rasa_core.train -d domain.yml -s data/stories.md -o models/current/dialogue -c policies.yml `
 
-## 9. To start acton server
+## 9. To start action server
 ` python -m rasa_core_sdk.endpoint --actions actions `
 
 ## 10. Test RASA through  command line
