@@ -52,3 +52,6 @@ https://dashboard.ngrok.com/auth
 ## Run NgRok
 
 `./ngrok authtoken <authcode>`
+
+## Command to generate ngrok url 
+> ngrok http 5004
