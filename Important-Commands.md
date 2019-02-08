@@ -33,3 +33,10 @@
 `$python -c "import rasa_nlu; print(rasa_nlu.__version__);"`
 
 `$python -c "import rasa_core; print(rasa_core.__version__);"`
+
+
+## 12. Checkout to latest code 
+git fetch -p
+git checkout nlu-training-core
+
+`$python -c "import rasa_core; print(rasa_core.__version__);"`
