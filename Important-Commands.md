@@ -45,3 +45,10 @@ https://api.slack.com/apps?new_app=1
 
 ## NgRok
 https://dashboard.ngrok.com/get-started
+
+## NgRok auth code
+https://dashboard.ngrok.com/auth
+
+## Run NgRok
+
+`./ngrok <authtoken>`
