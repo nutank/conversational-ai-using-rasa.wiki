@@ -40,3 +40,5 @@ git fetch -p
 git checkout nlu-training-core
 
 `$python -c "import rasa_core; print(rasa_core.__version__);"`
+
+https://api.slack.com/apps?new_app=1
