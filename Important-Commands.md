@@ -51,4 +51,4 @@ https://dashboard.ngrok.com/auth
 
 ## Run NgRok
 
-`./ngrok <authtoken>`
+`./ngrok authtoken <authcode>`
