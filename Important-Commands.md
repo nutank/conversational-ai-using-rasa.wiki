@@ -55,3 +55,7 @@ https://dashboard.ngrok.com/auth
 
 ## Command to generate ngrok url 
 > ngrok http 5004
+
+## Link to be pasted in slack events
+
+https://<your_ngrok_url>/webhooks/slack/webhook 
